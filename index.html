@@ -4,41 +4,63 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Domenico Macchia | Aerospace Engineering Portfolio</title>
-  <meta name="description" content="Portfolio for Domenico Macchia, an early-career aerospace engineer focused on manufacturing engineering, CAD tooling, quality systems, and aerospace inspection workflows.">
+  <meta name="description" content="Portfolio for Domenico Macchia, an aerospace engineer focused on manufacturing engineering, CAD tooling, quality systems, and aerospace inspection workflows.">
   <meta property="og:title" content="Domenico Macchia | Aerospace Engineering Portfolio">
   <meta property="og:description" content="Manufacturing engineering, quality systems, CAD tooling, and aerospace inspection portfolio.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/hero-aerospace-workspace.png">
+  <meta property="og:image" content="assets/domenico-macchia-headshot.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.dataset.theme = savedTheme;
+      }
+    } catch {}
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header" aria-label="Primary navigation">
     <a class="brand" href="#top" aria-label="Domenico Macchia home">DM</a>
-    <nav class="nav-links" aria-label="Portfolio sections">
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#background">Background</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="header-actions">
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <label class="theme-switch" for="theme-toggle">
+        <span class="sr-only">Toggle dark mode</span>
+        <input id="theme-toggle" type="checkbox">
+        <span class="theme-track" aria-hidden="true">
+          <span class="theme-option">Light</span>
+          <span class="theme-option">Dark</span>
+          <span class="theme-thumb"></span>
+        </span>
+      </label>
+    </div>
   </header>
 
   <main id="top">
     <section class="hero" aria-label="Portfolio introduction">
-      <img class="hero-image" src="assets/hero-aerospace-workspace.png" alt="Aerospace manufacturing workbench with CAD, fixtures, precision tools, and flight hardware">
-      <div class="hero-overlay" aria-hidden="true"></div>
       <div class="hero-content">
-        <p class="eyebrow">Early-career aerospace engineer</p>
-        <h1>Domenico Macchia</h1>
-        <p class="hero-copy">
-          Aerospace engineering and physics student focused on manufacturing engineering, CAD tooling,
-          quality systems, and inspection workflows for production aerospace hardware.
-        </p>
-        <div class="hero-actions" aria-label="Primary actions">
-          <a class="button button-primary" href="#projects">View Projects</a>
-          <a class="button button-secondary" href="#contact">Contact Me <span aria-hidden="true">-&gt;</span></a>
+        <div class="hero-text">
+          <p class="eyebrow">Aero Engr</p>
+          <h1>Domenico Macchia</h1>
+          <p class="hero-copy">
+            Aerospace engineering and physics student focused on manufacturing engineering, CAD tooling,
+            quality systems, and inspection workflows for production aerospace hardware.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="#contact">Contact Me <span aria-hidden="true">-&gt;</span></a>
+          </div>
         </div>
+        <figure class="profile-frame">
+          <img src="assets/domenico-macchia-headshot.png" alt="Domenico Macchia in a suit">
+        </figure>
       </div>
     </section>
 
