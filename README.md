@@ -12,3 +12,6 @@ Open `index.html` in a browser. No build step is required.
 - `styles.css` - Responsive visual design
 - `script.js` - Project filtering and email copy action
 - `assets/domenico-macchia-headshot.png` - Homepage portrait image
+- `assets/inspection-work.jpg` - Inspection workflow image
+- `assets/high-power-rocketry.jpg` - High-power rocketry image
+- `assets/snow-team.jpg` - CSULB Snow Team image
