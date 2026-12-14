@@ -813,3 +813,28 @@ h3 {
     align-items: stretch;
   }
 }
+
+#viscid {grid-column:1/-1;scroll-margin-top:7rem;padding:clamp(1.2rem,3vw,2.5rem)}
+#viscid .v-intro {display:grid;grid-template-columns:1.15fr 1fr;gap:2rem;align-items:center}
+#viscid h3 {font-size:clamp(2rem,4vw,3.6rem);color:var(--forest);margin:0 0 .45rem}
+#viscid img {display:block;width:100%;height:auto}
+#viscid figure {margin:0 auto;text-align:center;max-width:16rem}
+#viscid dl {display:grid;grid-template-columns:repeat(4,1fr);background:var(--forest-3);padding:1.2rem;gap:1rem;border-radius:1rem}
+#viscid dt, #viscid figcaption {font-size:.86rem;color:var(--ink)}
+#viscid dd {margin:0;font-weight:800;font-size:1.45rem;color:var(--forest)}
+#viscid summary,#viscid a {color:var(--forest);font-weight:800;cursor:pointer}
+#viscid summary {padding:.6rem 0}
+#viscid h4 {font-size:1.25rem;margin:1.2rem 0 .5rem}
+.v-links {display:flex;gap:1rem 2rem;flex-wrap:wrap}
+.v-links a {text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){
+ #viscid .v-intro {grid-template-columns:1fr;gap:.5rem}
+ #viscid dl {grid-template-columns:1fr 1fr;padding:.8rem}
+ #viscid dd {font-size:1.15rem}
+}
+#viscid figure.expo{max-width:100%}
+#viscid .expo img{border-radius:.85rem}
+#viscid figcaption{margin-top:.5rem}
+#viscid .models{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:1rem}
+#viscid .models img{height:clamp(7rem,14vw,12rem);object-fit:contain}
+#viscid details .v-intro + .v-intro {margin-top:1.5rem;border-top:1px solid var(--line);padding-top:1.5rem}
